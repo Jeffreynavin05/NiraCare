@@ -1,0 +1,68 @@
+:root {
+  /* =========================================
+     NiraCare Earthy Palette (UI2)
+     ========================================= */
+  --color-sandalwood: #F7F3E8;
+  --color-terracotta: #D27D56;
+  --color-terracotta-hover: #b86b48;
+  --color-peacock-blue: #4A6FA5;
+  --color-turmeric: #E9C46A;
+  --color-off-white: #FCFBF7;
+  --color-text-main: #2c3e50;
+  --color-text-muted: #5d6d7e;
+  --color-turmeric-dark: #d4af37;
+  --color-clay: #E76F51;
+  --color-sky-blue: #2A9D8F;
+  --color-sky-blue-hover: #238579;
+
+  /* =========================================
+     Semantic Mappings (Backward Compatibility)
+     ========================================= */
+
+  /* Primary = Peacock Blue (Professional, Trust) */
+  --color-primary: var(--color-peacock-blue);
+  --color-primary-dark: #3d5a80;
+  /* Calculated hover */
+  --color-primary-light: #e0f2fe;
+  /* Light blue accent */
+
+  /* Secondary = Terracotta (Accents, Buttons) */
+  --color-secondary: var(--color-terracotta);
+  --color-secondary-light: #FFF5F2;
+
+  /* Backgrounds */
+  --color-bg-base: var(--color-sandalwood);
+  --color-bg-surface: #FFFFFF;
+  --color-bg-subtle: var(--color-off-white);
+
+  /* Status */
+  --color-success: var(--color-sky-blue);
+  --color-warning: var(--color-turmeric);
+  --color-danger: var(--color-clay);
+
+  /* Text - mapped to new palette */
+  --color-text-primary: var(--color-text-main);
+  --color-text-secondary: var(--color-text-muted);
+
+  /* Borders */
+  --color-border: rgba(0, 0, 0, 0.1);
+
+  /* =========================================
+     UI2 Design Tokens
+     ========================================= */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 4px 20px rgba(74, 111, 165, 0.08);
+  --shadow-hover: 0 8px 30px rgba(74, 111, 165, 0.12);
+  --shadow-sm: var(--shadow-soft);
+  /* Mapping */
+
+  /* Typography */
+  --font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --max-width: 1200px;
+}

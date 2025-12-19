@@ -1,0 +1,128 @@
+
+.word-puzzle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  max-width: 600px;
+  height: 100vh;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f0f9ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  user-select: none;
+}
+
+.image-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-height: 40vh;
+  margin-bottom: 2rem;
+}
+
+.image-area img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.img-error {
+  width: 200px;
+  height: 200px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #666;
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+}
+
+.slots-area {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 3rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.slot {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 3px dashed #cbd5e1;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.slot.filled {
+  border-style: solid;
+  border-color: #4ade80; /* Green tint for success */
+  background-color: #dcfce7;
+  border: none;
+}
+
+.tile {
+  width: 64px;
+  height: 64px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 0 #94a3b8; /* 3D effect */
+  border: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #334155;
+  cursor: pointer;
+  touch-action: none; /* Important for touch dnd */
+}
+
+.tile.draggable:active {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.tile.placed {
+  width: 100%;
+  height: 100%;
+  box-shadow: none;
+  border: none;
+  background: transparent;
+  cursor: default;
+  font-size: 2.2rem;
+  color: #15803d;
+}
+
+.pool-area {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  min-height: 100px;
+  width: 100%;
+}
+
+.lang-toggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.8rem;
+  opacity: 0.3;
+  cursor: pointer;
+}
